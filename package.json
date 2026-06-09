@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-tinyuid",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Paste a Long URL link to shorten it",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-tinyuid",
